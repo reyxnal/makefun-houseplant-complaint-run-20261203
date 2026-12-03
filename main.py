@@ -8,6 +8,7 @@ import os
 import sys
 
 GREETING = "hey. it's me, the plant you watered once in a story."
+# Day seven: the soil escalates from thirst to independence.
 UPDATE = "day 7. my soil has filed for independence."
 ENTRY = f"{GREETING} {UPDATE}"
 CAP = 140
